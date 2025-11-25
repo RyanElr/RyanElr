@@ -1,2 +1,4 @@
 ### Hello everyone 👋
-🌱 I’m a React developper and learning DevOps things :)
+🌱 I’m a JS developer
+For now 2 years i've specialized my skills in NodeJs, MongoDB, ReactJS, NextJS, AWS and GraphQL.
+Gonna do some projects soon.
